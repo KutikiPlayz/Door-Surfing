@@ -15,9 +15,8 @@
 	"icon": "assets/doorsurfing/icon.png",
 	"environment": "*",
 	"entrypoints": {
-		"main": [
-			"kutikiplayz.doorsurfing.DoorSurfing"
-		]
+		"main": [ "kutikiplayz.doorsurfing.DoorSurfing" ],
+		"client": [ "kutikiplayz.doorsurfing.client.DoorSurfingClient" ]
 	},
 	"mixins": [
 		"doorsurfing.mixins.json"
