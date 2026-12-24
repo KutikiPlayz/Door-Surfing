@@ -3,9 +3,9 @@
 	"id": "doorsurfing",
 	"version": "${version}",
 	"name": "Door Surfing",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "You can now surf on doors.",
 	"authors": [
-		"Me!"
+		"KutikiPlayz"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
